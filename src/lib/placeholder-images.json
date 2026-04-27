@@ -1,0 +1,28 @@
+{
+  "placeholderImages": [
+    {
+      "id": "kerala-ghat",
+      "description": "A winding road through the lush green mountains of the Western Ghats in Kerala.",
+      "imageUrl": "https://images.unsplash.com/photo-1598091383021-15ddea10925d?q=80&w=1200&auto=format&fit=crop",
+      "imageHint": "ghat road"
+    },
+    {
+      "id": "himachal-highway",
+      "description": "A military convoy navigating a treacherous mountain highway in Himachal Pradesh.",
+      "imageUrl": "https://images.unsplash.com/photo-1581893339893-278278227b13?q=80&w=1200&auto=format&fit=crop",
+      "imageHint": "military convoy"
+    },
+    {
+      "id": "ooty-road",
+      "description": "A car driving on a scenic, tree-lined road in the Nilgiri hills near Ooty.",
+      "imageUrl": "https://images.unsplash.com/photo-1502877338535-766e1452684a?q=80&w=1200&auto=format&fit=crop",
+      "imageHint": "car road"
+    },
+    {
+      "id": "rural-village-road",
+      "description": "An ambulance on a road, representing emergency access in rural areas.",
+      "imageUrl": "https://storage.googleapis.com/project-magnolia-showcase-dev/65839a896e4242698971f490/6659f13677b10214a1f59265.png",
+      "imageHint": "ambulance road"
+    }
+  ]
+}
